@@ -1,2 +1,5 @@
-# VexarionLauncher-Updates
-Official VexarionLauncher releases
+# VexarionLauncher
+
+Official VexarionLauncher downloads.
+
+Download the latest version from Releases.
